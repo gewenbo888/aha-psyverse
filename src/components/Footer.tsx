@@ -10,9 +10,15 @@ const ECOSYSTEM_LINKS = [
   { href: "https://ledger.psyverse.fun", en: "Ledger", zh: "生命账簿" },
   { href: "https://bluefruit.psyverse.fun", en: "BlueFruit", zh: "蓝果短剧" },
   { href: "https://ai-for-money.psyverse.fun", en: "AI for Money", zh: "AI for Money" },
-  { href: "https://psyverse.fun/atlas", en: "Atlas", zh: "生态图谱" },
-  { href: "https://psyverse.fun/pay", en: "Reality Sovereignty", zh: "《现实主权》" },
-  { href: "https://psyverse.fun/payment", en: "Settlement", zh: "官方收款" },
+  { href: "https://potential.psyverse.fun", en: "Potential", zh: "繁星计划" },
+  { href: "https://sovereignty.psyverse.fun", en: "Sovereignty", zh: "个人主权" },
+  { href: "https://meaning.psyverse.fun", en: "Meaning", zh: "意义引擎" },
+  { href: "https://platforms.psyverse.fun", en: "Platforms", zh: "发布矩阵" },
+  { href: "https://psyverse-os.psyverse.fun", en: "Psyverse OS", zh: "主权OS" },
+  { href: "https://genesis.psyverse.fun", en: "Genesis", zh: "文明推演" },
+  { href: "https://psyverse.fun/atlas?src=aha-psyverse", en: "Atlas", zh: "生态图谱" },
+  { href: "https://psyverse.fun/pay?src=aha-psyverse", en: "Reality Sovereignty", zh: "《现实主权》" },
+  { href: "https://psyverse.fun/payment?src=aha-psyverse", en: "Settlement", zh: "官方收款" },
 ];
 
 export function Footer() {

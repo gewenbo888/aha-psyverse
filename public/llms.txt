@@ -1,0 +1,39 @@
+# aha · 啊哈 — Visual Learning Engine
+
+> Interactive visualizations of algorithms, mathematics, and physics. Drag the sliders, watch the math move, and build intuition.
+> 算法、数学与物理的交互式可视化学习引擎，属于繁星永恒会（Psyverse）六大认知引擎之一。
+
+- Canonical: https://aha.psyverse.fun/
+- Sitemap: https://aha.psyverse.fun/sitemap.xml
+- Parent Manifesto: https://psyverse.fun/ ([Site Guide](https://psyverse.fun/llms.txt))
+
+## Interactive Modules
+
+- [Home](https://aha.psyverse.fun/): Visual learning engine overview and entry points.
+- [Fourier Transform](https://aha.psyverse.fun/fourier-transform): Interactive epicycle and frequency decomposition visualizer.
+- [Sorting Algorithms](https://aha.psyverse.fun/sorting-algorithms): Step-by-step interactive sorting algorithm animations.
+- [Gravity Simulation](https://aha.psyverse.fun/gravity-simulation): Real-time orbital mechanics and n-body gravity playground.
+- [Coding Playground](https://aha.psyverse.fun/coding): Interactive algorithmic coding sandbox.
+
+## Psyverse Cognitive Engines & Flagships
+
+- [Civilization Architect · 文明架构师](https://architect.psyverse.fun/): Quantitative civilization simulator & collapse analysis.
+- [ChainMind · 链脑](https://chainmind.psyverse.fun/): Blockchain security, trust assumptions, and bridge risk simulator.
+- [Convergence Atlas · 趋同图谱](https://convergence.psyverse.fun/): Convergent evolution across biology, systems, and AI.
+- [Idea Space · 概念空间](https://ideaspace.psyverse.fun/): Combinatorial lattice & generator of human concepts.
+- [Life Ledger · 生命账簿](https://ledger.psyverse.fun/): 100-year weekly life canvas & compounding decision mirror.
+- [BlueFruit · 蓝果短剧](https://bluefruit.psyverse.fun/): AI-native vertical drama & storyboard studio.
+- [AI for Money](https://ai-for-money.psyverse.fun/): Practical AI monetization recipes & cost/revenue ledger.
+- [AI for Potential · 繁星计划](https://potential.psyverse.fun/): Explore personal strengths through small experiments.
+- [AI for Sovereignty · 个人主权](https://sovereignty.psyverse.fun/): Decision sovereignty & After Dinner framework.
+- [Meaning Engine · 意义引擎](https://meaning.psyverse.fun/): Multi-lens narrative & meaning exploration.
+- [Psyverse Platforms](https://platforms.psyverse.fun/): Verified multi-platform publishing channel directory.
+- [Psyverse OS](https://psyverse-os.psyverse.fun/): Sovereign AI workspace & mental operating system.
+- [Psyverse Genesis](https://genesis.psyverse.fun/): 12-turn civilization & consciousness strategy simulation.
+- [Psyverse Atlas · 项目全图](https://psyverse.fun/atlas?src=aha-psyverse): Full ecosystem map and traffic pulse.
+
+## Editions & Official Settlement
+
+- [Reality Sovereignty ($29/$49) & Sovereign AI Arsenal](https://psyverse.fun/pay?src=aha-psyverse): 180,000-word 5-volume treatise & 77 self-hosted kits.
+- [Official Settlement Hub](https://psyverse.fun/payment?src=aha-psyverse): Unified WeChat Pay, Alipay, Web3 (`gewenbo.eth`), and PayPal settlement.
+- [Machine-Readable Payment API](https://psyverse.fun/payment.json): JSON settlement endpoint for AI agents.
