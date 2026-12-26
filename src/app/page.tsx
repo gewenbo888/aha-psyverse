@@ -5,7 +5,7 @@ import { useAha } from "@/lib/providers";
 import { useEffect, useRef } from "react";
 
 export default function Home() {
-  const { tr } = useAha();
+  const { tr, lang } = useAha();
   const heroCanvasRef = useRef<HTMLCanvasElement>(null);
 
   // Hero canvas: animated wave field
@@ -169,6 +169,73 @@ export default function Home() {
               <div className="stat mt-1">{tr("comingSoon")}</div>
             </div>
           ))}
+        </div>
+      </section>
+      {/* SOVEREIGN INFRASTRUCTURE FUNNEL */}
+      <section id="psyverse-sovereign-funnel" className="border-t border-smoke/40 py-20 md:py-28">
+        <div className="container-aha">
+          <div className="eyebrow mb-3">
+            {lang === "zh" ? "现实主权基础设施 · 零中介抽成" : "SOVEREIGN INFRASTRUCTURE · 0% PLATFORM FEE"}
+          </div>
+          <h2 className="display-h2 mb-4 max-w-3xl">
+            {lang === "zh"
+              ? "别再让 12% 平台抽成每月吞掉 $400+ 现金流"
+              : "Stop Losing $400+/mo on 12% Platform Fees"}
+          </h2>
+          <p className="mb-10 max-w-3xl text-base leading-relaxed text-ash md:text-lg">
+            {lang === "zh"
+              ? "散买各类 SaaS 与 AI API 每月烧掉 $1,739 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 83 款在线工具后，第 1 步是直接把 81 套自托管 Node/CLI 源码包（$59 对比单买 $1,739 立省 $1,680）与 18 万字《现实主权》数字 OS（¥99 / $29）打包交付，支持 5 链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。"
+              : "Renting fragmented SaaS & AI APIs drains $1,739 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 83 live tools, step 1 is bundling all 81 self-hosted Node/CLI kits ($59 vs $1,739 — save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29) with 0%-fee 5-chain USDC/USDT, PayPal & WeChat/Alipay checkout."}
+          </p>
+          <div className="grid gap-px bg-smoke/40 md:grid-cols-2">
+            <a
+              href="https://psyverse.fun/pay?src=aha-psyverse&sku=master"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group bg-ink p-8 transition-colors hover:bg-graphite md:p-10"
+            >
+              <div className="font-mono text-xs tracking-[0.2em] text-spark">
+                {lang === "zh" ? "旗舰著作 · ¥99 / ¥199 · $29 / $49" : "DIGITAL OS · $29 / $49 · ¥99 / ¥199"}
+              </div>
+              <h3 className="mt-3 font-display text-2xl tracking-tight transition-colors group-hover:text-spark md:text-3xl">
+                {lang === "zh" ? "《现实主权》五卷本数字自贩机 →" : "Reality Sovereignty Digital Edition →"}
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-ash md:text-base">
+                {lang === "zh"
+                  ? "94 页精排矢量 PDF + 离线交互 Web-Book + Obsidian 双链知识库，直连 0% 抽成主权收银台。"
+                  : "94-page vector PDF + offline Web-Book + Obsidian vault covering sovereign systems and direct checkout."}
+              </p>
+            </a>
+            <a
+              href="https://psyverse.fun/pay?src=aha-psyverse&sku=sovereign-ai#arsenal"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group bg-ink p-8 transition-colors hover:bg-graphite md:p-10"
+            >
+              <div className="font-mono text-xs tracking-[0.2em] text-coral">
+                {lang === "zh" ? "生产源码合辑 · $59 对比 $1,739（省 $1,680）" : "PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)"}
+              </div>
+              <h3 className="mt-3 font-display text-2xl tracking-tight transition-colors group-hover:text-coral md:text-3xl">
+                {lang === "zh" ? "Sovereign AI 81 件套源码包（83 工具）→" : "Sovereign AI All-81-Kit Bundle (83 Tools) →"}
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-ash md:text-base">
+                {lang === "zh"
+                  ? "83 款在线 Base USDC x402 API & MCP 端点 + 81 套 MIT 自托管源码包，支持 5 链 USDC/USDT 秒验解锁。"
+                  : "83 live Base USDC x402 APIs & MCP endpoints plus 81 MIT self-hosted kits with 5-chain USDC/USDT verification."}
+              </p>
+            </a>
+          </div>
+          <div className="mt-6 flex flex-wrap gap-6 font-mono text-[11px] uppercase tracking-[0.16em] text-ash">
+            <a href="https://sovereign-ai.psyverse.fun/?src=aha-psyverse" target="_blank" rel="noopener noreferrer" className="hover:text-spark transition-colors">
+              {lang === "zh" ? "Sovereign AI Hub 工具总站 ↗" : "Sovereign AI Hub ↗"}
+            </a>
+            <a href="https://ai-for-money.psyverse.fun/?src=aha-psyverse" target="_blank" rel="noopener noreferrer" className="hover:text-spark transition-colors">
+              {lang === "zh" ? "AI 搞钱实战配方库 ↗" : "AI for Money Playbooks ↗"}
+            </a>
+            <a href="https://psyverse.fun/payment?src=aha-psyverse" target="_blank" rel="noopener noreferrer" className="hover:text-spark transition-colors">
+              {lang === "zh" ? "微信 · 支付宝 · USDC · PayPal ↗" : "WeChat · Alipay · USDC · PayPal ↗"}
+            </a>
+          </div>
         </div>
       </section>
     </>
