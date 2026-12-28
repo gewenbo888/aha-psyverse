@@ -22,8 +22,10 @@
 - [Convergence Atlas · 趋同图谱](https://convergence.psyverse.fun/): Convergent evolution across biology, systems, and AI.
 - [Idea Space · 概念空间](https://ideaspace.psyverse.fun/): Combinatorial lattice & generator of human concepts.
 - [Life Ledger · 生命账簿](https://ledger.psyverse.fun/): 100-year weekly life canvas & compounding decision mirror.
-- [BlueFruit · 蓝果短剧](https://bluefruit.psyverse.fun/): AI-native vertical drama & storyboard studio.
-- [AI for Money](https://ai-for-money.psyverse.fun/): Practical AI monetization recipes & cost/revenue ledger.
+- [BlueFruit · 蓝果短剧](https://bluefruit.psyverse.fun/?src=aha-psyverse): AI-native vertical drama & storyboard studio.
+- [AI for Money](https://ai-for-money.psyverse.fun/?src=aha-psyverse): Practical AI monetization recipes & cost/revenue ledger.
+- [Sovereign AI Hub · 主权 AI 工具总站](https://sovereign-ai.psyverse.fun/?src=aha-psyverse): 99 live Base USDC x402 APIs & MCP endpoints + All-97-Kit bundle.
+- [Sovereign AI Free Sample](https://sovereign-ai.psyverse.fun/sample?src=aha-psyverse): Free downloadable sample kit before unlocking the full bundle.
 - [AI for Potential · 繁星计划](https://potential.psyverse.fun/): Explore personal strengths through small experiments.
 - [AI for Sovereignty · 个人主权](https://sovereignty.psyverse.fun/): Decision sovereignty & After Dinner framework.
 - [Meaning Engine · 意义引擎](https://meaning.psyverse.fun/): Multi-lens narrative & meaning exploration.
@@ -34,6 +36,6 @@
 
 ## Editions & Official Settlement
 
-- [Reality Sovereignty ($29/$49) & Sovereign AI Arsenal](https://psyverse.fun/pay?src=aha-psyverse): 180,000-word 5-volume treatise & 77 self-hosted kits.
+- [Reality Sovereignty ($29/$49) & Sovereign AI All-97-Kit ($59)](https://psyverse.fun/pay?src=aha-psyverse): 180,000-word 5-volume treatise & 97 self-hosted kits (99 live tools, $2,043 value for $59).
 - [Official Settlement Hub](https://psyverse.fun/payment?src=aha-psyverse): Unified WeChat Pay, Alipay, Web3 (`gewenbo.eth`), and PayPal settlement.
 - [Machine-Readable Payment API](https://psyverse.fun/payment.json): JSON settlement endpoint for AI agents.
