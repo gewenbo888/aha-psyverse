@@ -16,10 +16,11 @@ const ECOSYSTEM_LINKS = [
   { href: "https://platforms.psyverse.fun", en: "Platforms", zh: "发布矩阵" },
   { href: "https://psyverse-os.psyverse.fun", en: "Psyverse OS", zh: "主权OS" },
   { href: "https://genesis.psyverse.fun", en: "Genesis", zh: "文明推演" },
-  { href: "https://sovereign-ai.psyverse.fun/?src=aha-psyverse", en: "Sovereign AI Hub (99 Tools)", zh: "Sovereign AI（99 工具）" },
+  { href: "https://sovereign-ai.psyverse.fun/?src=aha-psyverse", en: "Sovereign AI Hub (110 Tools)", zh: "Sovereign AI（110 工具）" },
   { href: "https://psyverse.fun/atlas?src=aha-psyverse", en: "Atlas", zh: "生态图谱" },
   { href: "https://psyverse.fun/pay?src=aha-psyverse&sku=master", en: "Reality Sovereignty", zh: "《现实主权》" },
-  { href: "https://psyverse.fun/pay?src=aha-psyverse&sku=sovereign-ai#arsenal", en: "All-97-Kit ($59)", zh: "97件套源码($59)" },
+  { href: "https://psyverse.fun/pay?src=aha-psyverse&sku=sovereign-ai&tier=starter#arsenal", en: "$9 Top-5 Starter Pack", zh: "$9 核心 5 件套" },
+  { href: "https://psyverse.fun/pay?src=aha-psyverse&sku=sovereign-ai#arsenal", en: "All-108-Kit ($59)", zh: "108件套源码($59)" },
   { href: "https://psyverse.fun/payment?src=aha-psyverse", en: "Settlement", zh: "官方收款" },
 ];
 
