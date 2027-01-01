@@ -184,8 +184,8 @@ export default function Home() {
           </h2>
           <p className="mb-10 max-w-3xl text-base leading-relaxed text-ash md:text-lg">
             {lang === "zh"
-              ? "散买各类 SaaS 与 AI API 每月烧掉 $2,252 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 110 款在线工具后，可先花 $9 入手核心 5 件套体验版，或直接把 108 套自托管 Node/CLI 源码包（$59 对比单买 $2,252 立省 $2,193）与 18 万字《现实主权》数字 OS（¥99 / $29）打包交付，支持 5 链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。"
-              : "Renting fragmented SaaS & AI APIs drains $2,252 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 110 live tools, start with the $9 Top-5 Starter Pack or bundle all 108 self-hosted Node/CLI kits ($59 vs $2,252 — save $2,193) plus the 180k-word Reality Sovereignty Digital OS ($29) with 0%-fee 5-chain USDC/USDT, PayPal & WeChat/Alipay checkout."}
+              ? "散买各类 SaaS 与 AI API 每月烧掉 $2,632 和每周 20+ 小时，但是闭源套壳平台依然锁死你的利润率。耗时 30 天实测 130 款在线工具后，可先花 $9 入手核心 5 件套体验版，或直接把 128 套自托管 Node/CLI 源码包（$59 对比单买 $2,632 立省 $2,573）与 18 万字《现实主权》数字 OS（¥99 / $29）打包交付，支持 5 链 USDC/USDT、PayPal 与微信支付宝 0 抽成秒发。"
+              : "Renting fragmented SaaS & AI APIs drains $2,632 and 20+ hours every week, however closed wrappers lock you out of your own margins. After 30 days auditing 130 live tools, start with the $9 Top-5 Starter Pack or bundle all 128 self-hosted Node/CLI kits ($59 vs $2,632 — save $2,573) plus the 180k-word Reality Sovereignty Digital OS ($29) with 0%-fee 5-chain USDC/USDT, PayPal & WeChat/Alipay checkout."}
           </p>
           <div className="grid gap-px bg-smoke/40 md:grid-cols-2">
             <a
@@ -213,15 +213,15 @@ export default function Home() {
               className="group bg-ink p-8 transition-colors hover:bg-graphite md:p-10"
             >
               <div className="font-mono text-xs tracking-[0.2em] text-coral">
-                {lang === "zh" ? "生产源码合辑 · $59 对比 $2,252（省 $2,193）" : "ALL-108-KIT · $59 VS $2,252 (SAVE $2,193)"}
+                {lang === "zh" ? "生产源码合辑 · $59 对比 $2,632（省 $2,573）" : "ALL-128-KIT · $59 VS $2,632 (SAVE $2,573)"}
               </div>
               <h3 className="mt-3 font-display text-2xl tracking-tight transition-colors group-hover:text-coral md:text-3xl">
-                {lang === "zh" ? "Sovereign AI 108 件套源码包（110 工具）→" : "Sovereign AI All-108-Kit Bundle (110 Tools) →"}
+                {lang === "zh" ? "Sovereign AI 128 件套源码包（130 工具）→" : "Sovereign AI All-128-Kit Bundle (130 Tools) →"}
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-ash md:text-base">
                 {lang === "zh"
-                  ? "110 款在线 Base USDC x402 API & MCP 端点 + 108 套 MIT 自托管源码包，支持 5 链 USDC/USDT 秒验解锁或 $9 核心 5 件套体验。"
-                  : "110 live Base USDC x402 APIs & MCP endpoints plus 108 MIT self-hosted kits with 5-chain USDC/USDT verification or $9 Top-5 Starter Pack."}
+                  ? "130 款在线 Base USDC x402 API & MCP 端点 + 128 套 MIT 自托管源码包，支持 5 链 USDC/USDT 秒验解锁或 $9 核心 5 件套体验。"
+                  : "130 live Base USDC x402 APIs & MCP endpoints plus 128 MIT self-hosted kits with 5-chain USDC/USDT verification or $9 Top-5 Starter Pack."}
               </p>
             </a>
           </div>

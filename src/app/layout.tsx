@@ -114,6 +114,7 @@ export default function RootLayout({
       "https://convergence.psyverse.fun/",
       "https://ideaspace.psyverse.fun/",
       "https://ledger.psyverse.fun/",
+      "https://litho.psyverse.fun/",
       "https://sovereign-ai.psyverse.fun/",
       "https://sovereign-ai.psyverse.fun/sample",
       "https://psyverse.fun/atlas",
